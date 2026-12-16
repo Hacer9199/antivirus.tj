@@ -1,0 +1,26 @@
+[
+  {
+    "id": "app-pc-1",
+    "name": "Antivirus.tj Security барои Компютер",
+    "platform": "pc",
+    "version": "v3.4.2",
+    "size": "52 MB",
+    "fileType": ".exe",
+    "downloadUrl": "/downloads/antivirus-pc-setup.exe",
+    "description": "Муҳофизати комил ва бефосилаи компютер (Windows 11/10/8/7) аз вирусҳо, фишинг ва нармафзорҳои зараровар бо суръати баланд.",
+    "isActive": true,
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "app-android-1",
+    "name": "Antivirus.tj Mobile барои Android",
+    "platform": "android",
+    "version": "v2.8.0",
+    "size": "24 MB",
+    "fileType": ".apk",
+    "downloadUrl": "/downloads/antivirus-mobile.apk",
+    "description": "Ҳимояи воқеии телефон ва планшетҳои Android аз барномаҳои шубҳанок, тозакунии хотира ва амнияти шабакаи Wi-Fi.",
+    "isActive": true,
+    "updatedAt": "2026-12-10"
+  }
+]
